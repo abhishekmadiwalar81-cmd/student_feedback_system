@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Feedback System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        🎓 Student Feedback System
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#about">About</a>
+    </div>
+
+</nav>
+
+
+<!-- ================= HOME ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Student Feedback System</h1>
+
+        <p>
+            Your feedback helps us improve teaching,
+            learning and academic quality.
+        </p>
+
+        <a href="#feedback" class="start-btn">
+            Give Feedback
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INFORMATION CARDS ================= -->
+
+<section class="information">
+
+    <h2>Why Give Feedback?</h2>
+
+    <div class="info-container">
+
+        <div class="info-card blue">
+
+            <div class="icon">📚</div>
+
+            <h3>Improve Teaching</h3>
+
+            <p>
+                Your feedback helps faculty improve
+                their teaching methods.
+            </p>
+
+        </div>
+
+
+        <div class="info-card green">
+
+            <div class="icon">💡</div>
+
+            <h3>Share Ideas</h3>
+
+            <p>
+                Share your suggestions and ideas
+                for better learning.
+            </p>
+
+        </div>
+
+
+        <div class="info-card orange">
+
+            <div class="icon">⭐</div>
+
+            <h3>Rate Faculty</h3>
+
+            <p>
+                Rate teaching quality and provide
+                valuable feedback.
+            </p>
+
+        </div>
+
+
+        <div class="info-card purple">
+
+            <div class="icon">🔒</div>
+
+            <h3>Easy & Secure</h3>
+
+            <p>
+                Submit your feedback through a
+                simple and secure system.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEEDBACK FORM ================= -->
+
+<section class="feedback-section" id="feedback">
+
+    <div class="feedback-box">
+
+        <div class="form-title">
+
+            <h2>📝 Student Feedback Form</h2>
+
+            <p>
+                Please provide honest feedback about
+                your learning experience.
+            </p>
+
+        </div>
+
+
+        <form id="feedbackForm">
+
+
+            <!-- STUDENT INFORMATION -->
+
+            <div class="section-box student-info">
+
+                <h3>👨‍🎓 Student Information</h3>
+
+                <div class="row">
+
+                    <div class="input-group">
+
+                        <label>Student Name</label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>USN</label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter your USN"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="row">
+
+                    <div class="input-group">
+
+                        <label>Semester</label>
+
+                        <select required>
+
+                            <option value="">
+                                Select Semester
+                            </option>
+
+                            <option>1st Semester</option>
+                            <option>2nd Semester</option>
+                            <option>3rd Semester</option>
+                            <option>4th Semester</option>
+                            <option>5th Semester</option>
+                            <option>6th Semester</option>
+                            <option>7th Semester</option>
+                            <option>8th Semester</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Branch</label>
+
+                        <select required>
+
+                            <option value="">
+                                Select Branch
+                            </option>
+
+                            <option>CSE</option>
+                            <option>AIML</option>
+                            <option>AIDS</option>
+                            <option>ISE</option>
+                            <option>ECE</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE INFORMATION -->
+
+            <div class="section-box course-info">
+
+                <h3>📚 Course Information</h3>
+
+                <div class="row">
+
+                    <div class="input-group">
+
+                        <label>Subject</label>
+
+                        <select required>
+
+                            <option value="">
+                                Select Subject
+                            </option>
+
+                            <option>
+                                Python Programming
+                            </option>
+
+                            <option>
+                                Data Structures
+                            </option>
+
+                            <option>
+                                Database Management System
+                            </option>
+
+                            <option>
+                                Computer Networks
+                            </option>
+
+                            <option>
+                                Operating System
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Faculty Name</label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter faculty name"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RATING SECTION -->
+
+            <div class="section-box rating-section">
+
+                <h3>⭐ Rate Your Experience</h3>
+
+                <p class="rating-info">
+                    Select one rating for each category.
+                </p>
+
+
+                <!-- Teaching -->
+
+                <div class="rating-card">
+
+                    <div class="rating-question">
+
+                        <strong>
+                            Teaching Quality
+                        </strong>
+
+                        <span>
+                            Clarity and effectiveness
+                        </span>
+
+                    </div>
+
+                    <div class="rating-options">
+
+                        <label class="rating poor">
+                            <input type="radio"
+                                   name="teaching"
+                                   required>
+                            <span>1</span>
+                            <small>Poor</small>
+                        </label>
+
+
+                        <label class="rating average">
+                            <input type="radio"
+                                   name="teaching">
+                            <span>2</span>
+                            <small>Average</small>
+                        </label>
+
+
+                        <label class="rating good">
+                            <input type="radio"
+                                   name="teaching">
+                            <span>3</span>
+                            <small>Good</small>
+                        </label>
+
+
+                        <label class="rating very-good">
+                            <input type="radio"
+                                   name="teaching">
+                            <span>4</span>
+                            <small>Very Good</small>
+                        </label>
+
+
+                        <label class="rating excellent">
+                            <input type="radio"
+                                   name="teaching">
+                            <span>5</span>
+                            <small>Excellent</small>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Communication -->
+
+                <div class="rating-card">
+
+                    <div class="rating-question">
+
+                        <strong>
+                            Communication Skills
+                        </strong>
+
+                        <span>
+                            Explanation and interaction
+                        </span>
+
+                    </div>
+
+                    <div class="rating-options">
+
+                        <label class="rating poor">
+                            <input type="radio"
+                                   name="communication"
+                                   required>
+                            <span>1</span>
+                            <small>Poor</small>
+                        </label>
+
+                        <label class="rating average">
+                            <input type="radio"
+                                   name="communication">
+                            <span>2</span>
+                            <small>Average</small>
+                        </label>
+
+                        <label class="rating good">
+                            <input type="radio"
+                                   name="communication">
+                            <span>3</span>
+                            <small>Good</small>
+                        </label>
+
+                        <label class="rating very-good">
+                            <input type="radio"
+                                   name="communication">
+                            <span>4</span>
+                            <small>Very Good</small>
+                        </label>
+
+                        <label class="rating excellent">
+                            <input type="radio"
+                                   name="communication">
+                            <span>5</span>
+                            <small>Excellent</small>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Knowledge -->
+
+                <div class="rating-card">
+
+                    <div class="rating-question">
+
+                        <strong>
+                            Subject Knowledge
+                        </strong>
+
+                        <span>
+                            Knowledge of the subject
+                        </span>
+
+                    </div>
+
+                    <div class="rating-options">
+
+                        <label class="rating poor">
+                            <input type="radio"
+                                   name="knowledge"
+                                   required>
+                            <span>1</span>
+                            <small>Poor</small>
+                        </label>
+
+                        <label class="rating average">
+                            <input type="radio"
+                                   name="knowledge">
+                            <span>2</span>
+                            <small>Average</small>
+                        </label>
+
+                        <label class="rating good">
+                            <input type="radio"
+                                   name="knowledge">
+                            <span>3</span>
+                            <small>Good</small>
+                        </label>
+
+                        <label class="rating very-good">
+                            <input type="radio"
+                                   name="knowledge">
+                            <span>4</span>
+                            <small>Very Good</small>
+                        </label>
+
+                        <label class="rating excellent">
+                            <input type="radio"
+                                   name="knowledge">
+                            <span>5</span>
+                            <small>Excellent</small>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Overall -->
+
+                <div class="rating-card">
+
+                    <div class="rating-question">
+
+                        <strong>
+                            Overall Experience
+                        </strong>
+
+                        <span>
+                            Overall satisfaction
+                        </span>
+
+                    </div>
+
+                    <div class="rating-options">
+
+                        <label class="rating poor">
+                            <input type="radio"
+                                   name="overall"
+                                   required>
+                            <span>1</span>
+                            <small>Poor</small>
+                        </label>
+
+                        <label class="rating average">
+                            <input type="radio"
+                                   name="overall">
+                            <span>2</span>
+                            <small>Average</small>
+                        </label>
+
+                        <label class="rating good">
+                            <input type="radio"
+                                   name="overall">
+                            <span>3</span>
+                            <small>Good</small>
+                        </label>
+
+                        <label class="rating very-good">
+                            <input type="radio"
+                                   name="overall">
+                            <span>4</span>
+                            <small>Very Good</small>
+                        </label>
+
+                        <label class="rating excellent">
+                            <input type="radio"
+                                   name="overall">
+                            <span>5</span>
+                            <small>Excellent</small>
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMMENTS -->
+
+            <div class="section-box comments-box">
+
+                <h3>💬 Comments & Suggestions</h3>
+
+                <textarea
+                    rows="6"
+                    placeholder="Write your feedback or suggestions here..."
+                ></textarea>
+
+            </div>
+
+
+            <!-- SUBMIT -->
+
+            <button
+                type="submit"
+                class="submit-button">
+
+                Submit Feedback
+
+            </button>
+
+
+            <div
+                id="successMessage"
+                class="success-message">
+
+                ✅ Feedback submitted successfully!
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>🎓 Student Feedback System</h3>
+
+    <p>
+        Improving education through student feedback.
+    </p>
+
+    <p class="copyright">
+        © 2026 Student Feedback System
+    </p>
+
+</footer>
+
+
+<script>
+
+document
+.getElementById("feedbackForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    document
+    .getElementById("successMessage")
+    .style.display = "block";
+
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+    });
+
+});
+
+</script>
+
+</body>
+
+</html>

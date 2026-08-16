@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin - Feedback</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Feedback Records</h2>
+
+<table>
+
+<tr>
+    <th>ID</th>
+    <th>Student</th>
+    <th>USN</th>
+    <th>Subject</th>
+    <th>Faculty</th>
+    <th>Teaching</th>
+    <th>Communication</th>
+    <th>Knowledge</th>
+    <th>Overall</th>
+    <th>Comments</th>
+</tr>
+
+{% for feedback in feedbacks %}
+
+<tr>
+
+<td>{{ feedback.id }}</td>
+<td>{{ feedback.student_name }}</td>
+<td>{{ feedback.usn }}</td>
+<td>{{ feedback.subject }}</td>
+<td>{{ feedback.faculty }}</td>
+<td>{{ feedback.teaching }}</td>
+<td>{{ feedback.communication }}</td>
+<td>{{ feedback.knowledge }}</td>
+<td>{{ feedback.overall }}</td>
+<td>{{ feedback.comments }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/" class="button">
+    Home
+</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Give Feedback</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h2>Student Feedback Form</h2>
+
+<form method="POST">
+
+    <label>Student Name</label>
+    <input type="text"
+           name="student_name"
+           placeholder="Enter your name"
+           required>
+
+    <label>USN</label>
+    <input type="text"
+           name="usn"
+           placeholder="Enter your USN"
+           required>
+
+    <label>Subject</label>
+
+    <select name="subject" required>
+        <option value="">Select Subject</option>
+        <option>Python Programming</option>
+        <option>Data Structures</option>
+        <option>Database Management System</option>
+        <option>Computer Networks</option>
+        <option>Operating System</option>
+    </select>
+
+    <label>Faculty</label>
+
+    <input type="text"
+           name="faculty"
+           placeholder="Enter faculty name"
+           required>
+
+
+    <label>Teaching Quality</label>
+
+    <select name="teaching" required>
+        <option value="">Select Rating</option>
+        <option value="1">1 - Poor</option>
+        <option value="2">2 - Average</option>
+        <option value="3">3 - Good</option>
+        <option value="4">4 - Very Good</option>
+        <option value="5">5 - Excellent</option>
+    </select>
+
+
+    <label>Communication Skills</label>
+
+    <select name="communication" required>
+        <option value="">Select Rating</option>
+        <option value="1">1 - Poor</option>
+        <option value="2">2 - Average</option>
+        <option value="3">3 - Good</option>
+        <option value="4">4 - Very Good</option>
+        <option value="5">5 - Excellent</option>
+    </select>
+
+
+    <label>Subject Knowledge</label>
+
+    <select name="knowledge" required>
+        <option value="">Select Rating</option>
+        <option value="1">1 - Poor</option>
+        <option value="2">2 - Average</option>
+        <option value="3">3 - Good</option>
+        <option value="4">4 - Very Good</option>
+        <option value="5">5 - Excellent</option>
+    </select>
+
+
+    <label>Overall Rating</label>
+
+    <select name="overall" required>
+        <option value="">Select Rating</option>
+        <option value="1">1 - Poor</option>
+        <option value="2">2 - Average</option>
+        <option value="3">3 - Good</option>
+        <option value="4">4 - Very Good</option>
+        <option value="5">5 - Excellent</option>
+    </select>
+
+
+    <label>Comments / Suggestions</label>
+
+    <textarea name="comments"
+              rows="5"
+              placeholder="Enter your comments"></textarea>
+
+
+    <button type="submit">
+        Submit Feedback
+    </button>
+
+</form>
+
+</div>
+
+</body>
+</html>
